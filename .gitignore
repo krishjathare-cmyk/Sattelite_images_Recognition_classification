@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+my_env/
+node_modules/
+dist/
+data/
+.env
